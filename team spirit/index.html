@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team Spirit Merch</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Inter&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="light">
+
+<header>
+  <div class="logo">
+    <img src="../image/logo.png">
+    <strong>Team Spirit Merch</strong>
+  </div>
+
+  <div class="navbar">
+    <button onclick="showCatalog()">Каталог</button>
+    <button onclick="openCart()">Корзина</button>
+    <button onclick="showProfile()">Профиль</button>
+    <button onclick="toggleTheme()">Тема</button>
+  </div>
+</header>
+
+<main>
+
+<section id="catalogPage">
+  <h2>Все товары</h2>
+  <div class="catalog">
+
+    <div class="card">
+      <img src="../image/tshirt.jpg">
+      <h3>Футболка Team Spirit 25–26</h3>
+      <p>5 499 ₽</p>
+      <button onclick="addToCart('Футболка Team Spirit 25–26',5499)">В корзину</button>
+    </div>
+
+    <div class="card">
+      <img src="../image/hoodie.jpg">
+      <h3>Худи Team Spirit 25–26</h3>
+      <p>7 499 ₽</p>
+      <button onclick="addToCart('Худи Team Spirit 25–26',7499)">В корзину</button>
+    </div>
+
+    <div class="card">
+      <img src="../image/longsleeve.jpg">
+      <h3>Лонгслив Team Spirit</h3>
+      <p>3 990 ₽</p>
+      <button onclick="addToCart('Лонгслив Team Spirit',3990)">В корзину</button>
+    </div>
+
+    <div class="card">
+      <img src="../image/cap.jpg">
+      <h3>Кепка Team Spirit</h3>
+      <p>1 990 ₽</p>
+      <button onclick="addToCart('Кепка Team Spirit',1990)">В корзину</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="cartPage" style="display:none">
+  <h2>Корзина</h2>
+  <div id="cartList"></div>
+  <p><b>Итого:</b> <span id="total">0</span> ₽</p>
+  <button class="checkout-btn" onclick="checkout()">Оформить заказ</button>
+</section>
+
+<section id="profilePage" style="display:none">
+  <h2>Профиль</h2>
+  <div class="profile">
+    <img src="../image/logo.png">
+    <div>
+      <p><b>Пользователь:</b> Team Spirit Fan</p>
+      <p><b>Email:</b> fan@teamspirit.gg</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="floating-cart" onclick="openCart()">🛒 Корзина (<span id="count">0</span>)</div>
+
+<script src="script.js"></script>
+</body>
+</html>
